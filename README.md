@@ -19,3 +19,5 @@ Execute os comandos Git no terminal para acompanhar o historico e as praticas re
 ## Licenca
 
 Este projeto esta sob a licenca MIT.
+
+Pratica de Issues concluida.
