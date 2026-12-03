@@ -1,0 +1,16 @@
+# Dependências
+node_modules/
+
+# Arquivos compilados e build
+dist/
+build/
+*.log
+
+# Variáveis de ambiente e segredos
+.env
+.env.local
+
+# Arquivos do sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
