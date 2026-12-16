@@ -1,0 +1,15 @@
+name: CI Simples
+
+on:
+  push:
+    branches: [ "**" ]
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar codigo
+        uses: actions/checkout@v4
+
+      - name: Executar verificacao
+        run: echo "Workflow executado com sucesso apos o push!"
